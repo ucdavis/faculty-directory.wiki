@@ -31,3 +31,14 @@ These `People` and `PeopleSources` are then viewed by admins in the application 
 ### Sync Sites Job
 
 Every hour, a small number of people flagged sync by the application are pushed/updated into SiteFarm.
+
+# Configuration
+
+### SiteFarm configuration
+
+In order to call the SiteFarm API, you need to do the following:
+
+1. Create an API user with the `SiteManager` role by going to `People -> Add User`
+1. Install the `JSON:API` SiteFarm extension and any dependencies it requires.
+
+`https://playground.sf.ucdavis.edu/` has already been configured for testing purposes and can also be used to [view the entire SiteFarm API documentation](https://playground.sf.ucdavis.edu/admin/config/services/openapi)]
